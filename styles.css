@@ -52,9 +52,7 @@
   /* ---------- hero ---------- */
   .hero{
     position:relative;
-    background:
-      linear-gradient(to bottom,rgba(255,255,255,0) 55%,#fff 100%),
-      radial-gradient(120% 90% at 85% 10%, #F7C24E 0%, var(--butter) 42%, var(--butter-deep) 100%);
+    background:linear-gradient(to right, var(--butter-deep) 0%, #fff 100%);
     padding:96px 0 108px;
     overflow:hidden;
   }
